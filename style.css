@@ -1,0 +1,45 @@
+*
+{
+  padding: 0px;
+  margin: 0px;
+  border: 0px;
+}
+body{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.container
+{
+  background-color: rgb(83, 125, 125);
+  width: 560px;
+  height: 560px;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 50px;
+
+}
+.grids{
+  background-color: antiquewhite;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.511)
+  
+}
+.controls
+{
+  color: black;
+  width: 560px;
+  height: max-content;
+  display: flex;
+  justify-content: space-around;
+}
+.btn
+{
+ background-color: antiquewhite;
+ border: 1px solid black;
+ border-radius: 5px ;
+ width: 150px;
+ padding: 10px;
+ cursor: pointer;
+}
